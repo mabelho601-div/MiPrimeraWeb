@@ -3,7 +3,7 @@
 /* generales */
 
 * {
-    box-sizing: border-box;    
+    box-sizing: border-box;
     padding: 0;
     margin: 0;
 }
@@ -13,18 +13,49 @@ body {
     margin: 10px;
     display: grid;
     justify-content: center;
-    grid-template-columns: repeat(3, 440px);
-    grid-template-rows: 85px 315px 315px 300px 85px;
-    grid-template-areas: 
-    "header header header"
-    "section section aside"
-    "section section aside"
-    "main main aside"
-    "footer footer footer";
+
 }
 
-h1,h2,h3,h4,h5,h6,p,a,li,i {
-color: black;
+.home {
+    grid-template-columns: repeat(3, 440px);
+    grid-template-rows: 85px 315px 315px 300px 85px;
+    grid-template-areas:
+        "header header header"
+        "section section aside"
+        "section section aside"
+        "main main aside"
+        "footer footer footer";
+}
+
+.contacto {
+    display: grid;
+    width: 100%;
+    max-width: 1320px;
+    margin: 10px auto;
+    grid-template-columns: 1fr;
+    grid-template-rows: 85px auto auto 300px 85px;
+    grid-template-areas:
+        "header"
+        "section"
+        "aside"
+        "main"
+        "footer";
+    gap: 10px;
+}
+
+
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a,
+li,
+i {
+    color: black;
 }
 
 hr {
@@ -145,7 +176,13 @@ aside {
     border-radius: 5px;
 }
 
-aside #proyectos,
+aside #proyectos {
+    margin: 15px 0 15px 15px;
+    padding: 20px;
+    min-height: 595px;
+
+}
+
 aside .redes {
     margin: 15px 0 0 15px;
     padding: 20px;
@@ -157,7 +194,7 @@ aside .redes {
     column-gap: 25px;
 }
 
-aside #proyectos >h2 {
+aside #proyectos>h2 {
     margin-bottom: 30px;
 
 }
@@ -182,4 +219,14 @@ footer {
 
 footer p {
     text-align: center;
+}
+
+/* Contacto */
+
+#form-contacto {
+    column-gap: 10px;
+    margin: 15px 15px;
+    align-items: center;
+    max-width: 1320px;
+    padding: 15px;
 }
